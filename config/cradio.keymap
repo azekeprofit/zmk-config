@@ -266,6 +266,11 @@
             bindings = <&kp F17>;
             key-positions = <29 20>;
         };
+
+        colon {
+            bindings = <&kp COLON>;
+            key-positions = <18 9>;
+        };
     };
 
     macros {
