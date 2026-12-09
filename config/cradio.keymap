@@ -169,7 +169,7 @@
 
         ru_colon {
             bindings = <&kp LS(NUMBER_6)>;
-            key-positions = <28 17>;
+            key-positions = <18 9>;
             layers = <1>;
         };
 
@@ -267,9 +267,16 @@
             key-positions = <29 20>;
         };
 
-        colon {
+        en_colon {
             bindings = <&kp COLON>;
             key-positions = <18 9>;
+            layers = <0>;
+        };
+
+        kz_colon {
+            bindings = <&kp LS(N7)>;
+            key-positions = <9 18>;
+            layers = <5>;
         };
     };
 
