@@ -268,13 +268,13 @@
         };
 
         en_colon {
-            bindings = <&kp COLON>;
+            bindings = <&kp LS(SEMICOLON)>;
             key-positions = <18 9>;
             layers = <0>;
         };
 
         kz_colon {
-            bindings = <&kp LS(N7)>;
+            bindings = <&kp LS(NUMBER_7)>;
             key-positions = <9 18>;
             layers = <5>;
         };
